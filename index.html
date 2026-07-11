@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>The Riverside Inn — Boutique Stay in Dombivli, near Mumbai</title>
+<meta name="description" content="The Riverside Inn is a boutique hotel in Dombivli West, near Mumbai — warm hospitality, elegant rooms & suites, restaurant, free Wi-Fi and easy connectivity. Book your stay." />
+<meta name="theme-color" content="#0f3b34" />
+
+<!-- Open Graph / social preview -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="The Riverside Inn — Boutique Stay near Mumbai" />
+<meta property="og:description" content="A calm, boutique retreat in Dombivli West. Elegant rooms, warm service and thoughtful comfort minutes from the heart of the city." />
+<meta property="og:image" content="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1400&q=80" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f3b34'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='19' fill='%23c9a24b' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E" />
+
+<style>
+  :root{
+    --forest:#0f3b34;
+    --forest-deep:#0a2b26;
+    --teal:#14524a;
+    --gold:#c9a24b;
+    --gold-soft:#dcbd77;
+    --cream:#f7f2e9;
+    --cream-2:#efe6d6;
+    --ink:#1d221f;
+    --muted:#5c6a64;
+    --line:rgba(15,59,52,.14);
+    --white:#ffffff;
+    --shadow:0 18px 50px -22px rgba(10,43,38,.5);
+    --radius:18px;
+    --maxw:1180px;
+    --serif:"Cormorant Garamond", Georgia, serif;
+    --sans:"Jost", system-ui, -apple-system, Segoe UI, sans-serif;
+  }
+
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:var(--sans);
+    color:var(--ink);
+    background:var(--cream);
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.08;margin:0}
+  p{margin:0}
+  ::selection{background:var(--gold);color:var(--forest-deep)}
+
+  :focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 clamp(20px,5vw,48px)}
+  .eyebrow{
+    font-size:.74rem;letter-spacing:.34em;text-transform:uppercase;
+    font-weight:600;color:var(--gold);margin:0 0 14px;
+  }
+  .eyebrow.center{display:flex;justify-content:center;gap:14px;align-items:center}
+  .eyebrow.center::before,.eyebrow.center::after{content:"";height:1px;width:34px;background:var(--gold);opacity:.6}
+  section{padding:clamp(64px,9vw,120px) 0}
+
+  /* ---------- Buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;
+    font-family:var(--sans);font-weight:500;font-size:.92rem;letter-spacing:.03em;
+    padding:15px 30px;border-radius:50px;cursor:pointer;border:1.5px solid transparent;
+    transition:transform .3s ease,background .3s ease,color .3s ease,box-shadow .3s ease;
+    white-space:nowrap;
+  }
+  .btn-gold{background:var(--gold);color:var(--forest-deep);box-shadow:0 12px 30px -14px rgba(201,162,75,.9)}
+  .btn-gold:hover{background:var(--gold-soft);transform:translateY(-3px)}
+  .btn-ghost{background:transparent;border-color:rgba(247,242,233,.5);color:var(--cream)}
+  .btn-ghost:hover{background:rgba(247,242,233,.12);border-color:var(--cream);transform:translateY(-3px)}
+  .btn-outline{background:transparent;border-color:var(--forest);color:var(--forest)}
+  .btn-outline:hover{background:var(--forest);color:var(--cream);transform:translateY(-3px)}
+
+  /* ---------- Header ---------- */
+  header{
+    position:fixed;inset:0 0 auto 0;z-index:100;
+    transition:background .4s ease,box-shadow .4s ease,padding .4s ease;
+    padding:22px 0;
+  }
+  header.scrolled{
+    background:rgba(247,242,233,.82);
+    backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    box-shadow:0 1px 0 var(--line);padding:12px 0;
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:20px}
+  .logo{display:flex;align-items:center;gap:12px;font-family:var(--serif);font-size:1.5rem;font-weight:700;color:var(--cream);letter-spacing:.01em;transition:color .4s ease}
+  header.scrolled .logo{color:var(--forest)}
+  .logo .mark{
+    width:40px;height:40px;border-radius:10px;display:grid;place-items:center;flex:0 0 auto;
+    background:var(--gold);color:var(--forest-deep);font-weight:700;font-size:1.25rem;
+  }
+  .logo small{display:block;font-family:var(--sans);font-size:.56rem;letter-spacing:.32em;text-transform:uppercase;opacity:.75;font-weight:400;margin-top:2px}
+
+  .nav-links{display:flex;align-items:center;gap:30px;list-style:none;margin:0;padding:0}
+  .nav-links a{font-size:.86rem;letter-spacing:.05em;color:var(--cream);font-weight:400;position:relative;transition:color .3s ease;opacity:.92}
+  header.scrolled .nav-links a{color:var(--ink)}
+  .nav-links a::after{content:"";position:absolute;left:0;bottom:-6px;height:1.5px;width:0;background:var(--gold);transition:width .3s ease}
+  .nav-links a:hover{opacity:1}
+  .nav-links a:hover::after{width:100%}
+  .nav-cta{display:flex;align-items:center;gap:14px}
+  .nav .btn{padding:12px 24px;font-size:.85rem}
+  header.scrolled .btn-ghost{border-color:var(--forest);color:var(--forest)}
+  header.scrolled .btn-ghost:hover{background:var(--forest);color:var(--cream)}
+
+  .burger{display:none;background:none;border:none;cursor:pointer;padding:8px;flex-direction:column;gap:5px}
+  .burger span{width:26px;height:2px;background:var(--cream);border-radius:2px;transition:.3s}
+  header.scrolled .burger span{background:var(--forest)}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;min-height:100vh;display:flex;align-items:center;
+    color:var(--cream);padding-top:120px;padding-bottom:56px;
+  }
+  .hero::before{
+    content:"";position:absolute;inset:0;z-index:-2;
+    background:url("https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1900&q=80") center/cover no-repeat;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;z-index:-1;
+    background:linear-gradient(120deg,rgba(10,43,38,.92) 0%,rgba(10,43,38,.6) 45%,rgba(10,43,38,.28) 100%);
+  }
+  .hero-inner{max-width:680px}
+  .hero .eyebrow{color:var(--gold-soft)}
+  .hero h1{font-size:clamp(2.9rem,7vw,5.2rem);letter-spacing:-.01em}
+  .hero h1 em{font-style:italic;color:var(--gold-soft)}
+  .hero p.lead{font-size:clamp(1.02rem,2vw,1.22rem);max-width:540px;margin:22px 0 34px;color:rgba(247,242,233,.9);font-weight:300}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:14px}
+
+  .stars{color:var(--gold);letter-spacing:2px;font-size:.9rem}
+  .hero-rating{display:flex;align-items:center;gap:12px;margin-top:34px;font-size:.85rem;color:rgba(247,242,233,.85)}
+  .hero-rating strong{font-weight:500}
+
+  /* Booking bar (decorative) */
+  .bookbar{
+    margin-top:44px;background:rgba(247,242,233,.1);border:1px solid rgba(247,242,233,.22);
+    backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+    border-radius:16px;padding:16px;display:grid;
+    grid-template-columns:1fr 1fr 1fr auto;gap:14px;align-items:end;max-width:640px;
+  }
+  .bookbar .fld{display:flex;flex-direction:column;gap:6px}
+  .bookbar label{font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-soft)}
+  .bookbar .val{font-family:var(--serif);font-size:1.12rem;color:var(--cream);font-weight:500}
+  .bookbar .btn{width:100%;justify-content:center}
+
+  /* ---------- Section headings ---------- */
+  .sec-head{max-width:640px;margin-bottom:56px}
+  .sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+  .sec-head h2{font-size:clamp(2.1rem,4.6vw,3.3rem);color:var(--forest)}
+  .sec-head h2 em{font-style:italic;color:var(--gold)}
+  .sec-head p{margin-top:16px;color:var(--muted);font-size:1.05rem;font-weight:300}
+
+  /* ---------- About ---------- */
+  .about{background:var(--cream)}
+  .about-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(36px,6vw,80px);align-items:center}
+  .about-copy p{color:var(--muted);margin-top:18px;font-weight:300;font-size:1.05rem}
+  .about-copy .btn{margin-top:30px}
+  .about-stats{display:flex;gap:32px;margin-top:36px;flex-wrap:wrap}
+  .about-stats .num{font-family:var(--serif);font-size:2.4rem;color:var(--forest);font-weight:600;line-height:1}
+  .about-stats .lbl{font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-top:6px}
+  .about-media{position:relative}
+  .about-media img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;height:520px;object-fit:cover}
+  .about-media .badge{
+    position:absolute;left:-22px;bottom:34px;background:var(--forest);color:var(--cream);
+    padding:22px 26px;border-radius:14px;box-shadow:var(--shadow);max-width:210px;
+  }
+  .about-media .badge .b-num{font-family:var(--serif);font-size:1.9rem;color:var(--gold-soft);font-weight:600}
+  .about-media .badge .b-txt{font-size:.82rem;color:rgba(247,242,233,.86);margin-top:4px;font-weight:300}
+
+  /* ---------- Rooms ---------- */
+  .rooms{background:linear-gradient(180deg,var(--cream) 0%,var(--cream-2) 100%)}
+  .room-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+  .room-card{
+    background:var(--white);border-radius:var(--radius);overflow:hidden;
+    box-shadow:0 14px 40px -26px rgba(10,43,38,.5);border:1px solid var(--line);
+    display:flex;flex-direction:column;transition:transform .4s ease,box-shadow .4s ease;
+  }
+  .room-card:hover{transform:translateY(-8px);box-shadow:0 30px 60px -30px rgba(10,43,38,.6)}
+  .room-photo{position:relative;overflow:hidden;aspect-ratio:4/3}
+  .room-photo img{width:100%;height:100%;object-fit:cover;transition:transform .7s ease}
+  .room-card:hover .room-photo img{transform:scale(1.08)}
+  .room-photo .tag{
+    position:absolute;top:14px;left:14px;background:rgba(10,43,38,.82);color:var(--cream);
+    font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;padding:7px 13px;border-radius:50px;backdrop-filter:blur(4px);
+  }
+  .room-body{padding:26px 26px 28px;display:flex;flex-direction:column;flex:1}
+  .room-body h3{font-size:1.7rem;color:var(--forest)}
+  .room-body .rdesc{color:var(--muted);font-size:.94rem;margin-top:8px;font-weight:300;flex:0 0 auto}
+  .amen{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 20px}
+  .amen span{
+    display:inline-flex;align-items:center;gap:6px;font-size:.76rem;color:var(--teal);
+    background:var(--cream);border:1px solid var(--line);padding:6px 11px;border-radius:50px;font-weight:500;
+  }
+  .amen span svg{width:14px;height:14px;stroke:var(--gold);fill:none;stroke-width:1.7}
+  .room-foot{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin-top:auto;padding-top:18px;border-top:1px solid var(--line)}
+  .price .p{font-family:var(--serif);font-size:1.9rem;color:var(--forest);font-weight:600;line-height:1}
+  .price .per{font-size:.76rem;color:var(--muted);letter-spacing:.04em}
+  .room-foot .btn{padding:11px 22px;font-size:.83rem}
+
+  /* ---------- Amenities ---------- */
+  .amenities{background:var(--forest);color:var(--cream);position:relative;overflow:hidden}
+  .amenities .eyebrow{color:var(--gold-soft)}
+  .amenities .sec-head h2{color:var(--cream)}
+  .amenities .sec-head p{color:rgba(247,242,233,.72)}
+  .amen-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:8px}
+  .amen-card{
+    background:rgba(247,242,233,.05);border:1px solid rgba(247,242,233,.13);border-radius:14px;
+    padding:30px 24px;transition:transform .35s ease,background .35s ease,border-color .35s ease;
+  }
+  .amen-card:hover{transform:translateY(-6px);background:rgba(247,242,233,.09);border-color:rgba(201,162,75,.5)}
+  .amen-card .ico{width:52px;height:52px;border-radius:12px;background:rgba(201,162,75,.15);display:grid;place-items:center;margin-bottom:16px}
+  .amen-card .ico svg{width:26px;height:26px;stroke:var(--gold-soft);fill:none;stroke-width:1.6}
+  .amen-card h3{font-size:1.3rem;color:var(--cream)}
+  .amen-card p{font-size:.86rem;color:rgba(247,242,233,.68);margin-top:7px;font-weight:300}
+
+  /* ---------- Gallery ---------- */
+  .gallery{background:var(--cream)}
+  .gal-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:200px;gap:16px}
+  .gal-grid figure{margin:0;overflow:hidden;border-radius:14px;position:relative}
+  .gal-grid img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+  .gal-grid figure:hover img{transform:scale(1.1)}
+  .gal-grid figure::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(10,43,38,.4));opacity:0;transition:opacity .4s ease}
+  .gal-grid figure:hover::after{opacity:1}
+  .gspan-2{grid-column:span 2}
+  .grow-2{grid-row:span 2}
+
+  /* ---------- Attractions ---------- */
+  .attractions{background:linear-gradient(180deg,var(--cream-2),var(--cream))}
+  .attr-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+  .attr-card{
+    display:flex;gap:20px;align-items:center;background:var(--white);border:1px solid var(--line);
+    border-radius:14px;padding:22px;box-shadow:0 10px 30px -24px rgba(10,43,38,.5);
+    transition:transform .35s ease,box-shadow .35s ease;
+  }
+  .attr-card:hover{transform:translateY(-5px);box-shadow:0 22px 44px -28px rgba(10,43,38,.55)}
+  .attr-card .thumb{width:96px;height:96px;flex:0 0 auto;border-radius:12px;overflow:hidden}
+  .attr-card .thumb img{width:100%;height:100%;object-fit:cover}
+  .attr-card h3{font-size:1.35rem;color:var(--forest)}
+  .attr-card .dist{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-top:4px}
+  .attr-card p{color:var(--muted);font-size:.88rem;margin-top:8px;font-weight:300}
+
+  /* ---------- Testimonials ---------- */
+  .reviews{background:var(--forest-deep);color:var(--cream)}
+  .reviews .eyebrow{color:var(--gold-soft)}
+  .reviews .sec-head h2{color:var(--cream)}
+  .rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .rev-card{
+    background:rgba(247,242,233,.05);border:1px solid rgba(247,242,233,.12);border-radius:16px;
+    padding:32px 28px;display:flex;flex-direction:column;gap:16px;
+  }
+  .rev-card .stars{font-size:1rem}
+  .rev-card blockquote{margin:0;font-family:var(--serif);font-size:1.28rem;font-style:italic;line-height:1.4;color:rgba(247,242,233,.94)}
+  .rev-who{display:flex;align-items:center;gap:13px;margin-top:auto}
+  .rev-who .av{width:46px;height:46px;border-radius:50%;object-fit:cover;flex:0 0 auto}
+  .rev-who .nm{font-weight:500;font-size:.95rem}
+  .rev-who .rl{font-size:.76rem;color:rgba(247,242,233,.6)}
+
+  /* ---------- Booking / Contact ---------- */
+  .book{background:var(--cream)}
+  .book-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(36px,6vw,72px);align-items:start}
+  .book-info .eyebrow{color:var(--gold)}
+  .book-info h2{font-size:clamp(2rem,4.4vw,3rem);color:var(--forest)}
+  .book-info h2 em{font-style:italic;color:var(--gold)}
+  .book-info>p{color:var(--muted);margin-top:16px;font-weight:300;font-size:1.05rem}
+  .contact-list{list-style:none;padding:0;margin:32px 0 0;display:flex;flex-direction:column;gap:20px}
+  .contact-list li{display:flex;gap:16px;align-items:flex-start}
+  .contact-list .ci{width:44px;height:44px;flex:0 0 auto;border-radius:11px;background:var(--forest);display:grid;place-items:center}
+  .contact-list .ci svg{width:20px;height:20px;stroke:var(--gold-soft);fill:none;stroke-width:1.7}
+  .contact-list .lbl{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:600}
+  .contact-list .txt{color:var(--ink);font-weight:400;margin-top:2px}
+  .contact-list a.txt:hover{color:var(--forest)}
+  .map{margin-top:28px;border-radius:14px;overflow:hidden;border:1px solid var(--line);position:relative;height:200px;background:var(--cream-2)}
+  .map iframe{width:100%;height:100%;border:0;filter:grayscale(.2) contrast(1.05)}
+
+  form.card{
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(26px,4vw,42px);box-shadow:var(--shadow);
+  }
+  form.card h3{font-size:1.7rem;color:var(--forest);margin-bottom:6px}
+  form.card .fmsub{color:var(--muted);font-size:.9rem;font-weight:300;margin-bottom:24px}
+  .frow{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .field{display:flex;flex-direction:column;gap:7px;margin-bottom:16px}
+  .field label{font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);font-weight:600}
+  .field input,.field select,.field textarea{
+    font-family:var(--sans);font-size:.95rem;color:var(--ink);background:var(--cream);
+    border:1.5px solid transparent;border-radius:11px;padding:13px 15px;transition:border-color .25s ease,background .25s ease;
+  }
+  .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--gold);background:var(--white)}
+  .field textarea{resize:vertical;min-height:96px}
+  form.card .btn{width:100%;justify-content:center;margin-top:8px}
+  .form-note{font-size:.78rem;color:var(--muted);text-align:center;margin-top:14px}
+  .success{
+    display:none;margin-top:18px;padding:15px 18px;border-radius:12px;
+    background:rgba(20,82,74,.1);border:1px solid rgba(20,82,74,.3);color:var(--teal);
+    font-size:.9rem;align-items:center;gap:10px;
+  }
+  .success.show{display:flex}
+  .success svg{width:20px;height:20px;stroke:var(--teal);fill:none;stroke-width:2;flex:0 0 auto}
+
+  /* ---------- Footer ---------- */
+  footer{background:var(--forest-deep);color:rgba(247,242,233,.72);padding:72px 0 30px}
+  .foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:40px;padding-bottom:44px;border-bottom:1px solid rgba(247,242,233,.12)}
+  .foot-brand .logo{color:var(--cream);margin-bottom:16px}
+  .foot-brand p{font-size:.9rem;font-weight:300;max-width:280px}
+  .foot-col h4{font-family:var(--sans);font-size:.76rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-soft);margin:0 0 18px;font-weight:600}
+  .foot-col ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:11px}
+  .foot-col a,.foot-col li{font-size:.9rem;font-weight:300;transition:color .25s ease}
+  .foot-col a:hover{color:var(--gold-soft)}
+  .socials{display:flex;gap:12px;margin-top:16px}
+  .socials a{width:38px;height:38px;border-radius:50%;border:1px solid rgba(247,242,233,.2);display:grid;place-items:center;transition:.3s}
+  .socials a:hover{background:var(--gold);border-color:var(--gold)}
+  .socials svg{width:17px;height:17px;stroke:var(--cream);fill:none;stroke-width:1.7}
+  .socials a:hover svg{stroke:var(--forest-deep)}
+  .foot-bottom{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-top:26px;font-size:.82rem;font-weight:300}
+  .foot-bottom a{color:var(--gold-soft);font-weight:400}
+  .foot-bottom a:hover{text-decoration:underline}
+
+  /* ---------- Reveal ---------- */
+  .reveal{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s ease}
+  .reveal.in{opacity:1;transform:none}
+  .reveal.d1{transition-delay:.08s}.reveal.d2{transition-delay:.16s}.reveal.d3{transition-delay:.24s}
+
+  /* ---------- Responsive ---------- */
+  @media(max-width:980px){
+    .room-grid,.rev-grid{grid-template-columns:1fr 1fr}
+    .amen-grid{grid-template-columns:1fr 1fr}
+    .about-grid,.book-grid{grid-template-columns:1fr}
+    .about-media{order:-1}
+    .about-media img{height:380px}
+    .attr-grid{grid-template-columns:1fr}
+  }
+  @media(max-width:760px){
+    .nav-links,.nav-cta .btn-ghost{display:none}
+    .burger{display:flex}
+    .nav-links{
+      position:fixed;inset:0 0 0 auto;width:min(80vw,320px);background:var(--forest);
+      flex-direction:column;align-items:flex-start;justify-content:center;gap:28px;
+      padding:0 40px;transform:translateX(100%);transition:transform .4s ease;z-index:120;
+    }
+    .nav-links.open{display:flex;transform:none;box-shadow:var(--shadow)}
+    .nav-links a{color:var(--cream);font-size:1.1rem}
+    header.scrolled .nav-links a{color:var(--cream)}
+    .nav-links .m-cta{margin-top:8px}
+    .nav-links .m-cta .btn{padding:13px 26px}
+    .navmask{position:fixed;inset:0;background:rgba(10,43,38,.5);opacity:0;pointer-events:none;transition:.4s;z-index:110}
+    .navmask.open{opacity:1;pointer-events:auto}
+    .bookbar{grid-template-columns:1fr 1fr;gap:12px}
+    .bookbar .btn{grid-column:span 2}
+    .room-grid,.rev-grid,.amen-grid{grid-template-columns:1fr}
+    .gal-grid{grid-template-columns:1fr 1fr;grid-auto-rows:160px}
+    .gspan-2{grid-column:span 1}.grow-2{grid-row:span 1}
+    .frow{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .about-media .badge{left:0}
+  }
+  @media(max-width:460px){
+    .foot-grid{grid-template-columns:1fr}
+    .hero-cta .btn{flex:1}
+  }
+  @media(prefers-reduced-motion:reduce){
+    *{scroll-behavior:auto!important}
+    .reveal{opacity:1;transform:none;transition:none}
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header id="header">
+  <nav class="nav wrap" aria-label="Primary">
+    <a class="logo" href="#top" aria-label="The Riverside Inn — home">
+      <span class="mark" aria-hidden="true">R</span>
+      <span>The Riverside Inn<small>Boutique Stay · Dombivli</small></span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#rooms">Rooms</a></li>
+      <li><a href="#amenities">Amenities</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#nearby">Nearby</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li class="m-cta"><a class="btn btn-gold" href="#book">Book Your Stay</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a class="btn btn-ghost" href="tel:+912212345678">Call Us</a>
+      <a class="btn btn-gold" href="#book">Book Your Stay</a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+</header>
+<div class="navmask" id="navmask" aria-hidden="true"></div>
+
+<!-- ============ HERO ============ -->
+<main id="top">
+<section class="hero" aria-label="Welcome">
+  <div class="wrap hero-inner reveal in">
+    <p class="eyebrow">Dombivli West · 45 min from Mumbai</p>
+    <h1>A quiet <em>riverside</em> retreat, moments from the city.</h1>
+    <p class="lead">Warm hospitality, thoughtfully appointed rooms and slow mornings by the water. The Riverside Inn is where comfort meets calm — your home away from home.</p>
+    <div class="hero-cta">
+      <a class="btn btn-gold" href="#book">Check Availability</a>
+      <a class="btn btn-ghost" href="#rooms">Explore Rooms</a>
+    </div>
+
+    <!-- decorative booking bar -->
+    <div class="bookbar" role="group" aria-label="Booking summary (illustrative)">
+      <div class="fld"><label>Check-in</label><span class="val">Fri, 18 Jul</span></div>
+      <div class="fld"><label>Check-out</label><span class="val">Sun, 20 Jul</span></div>
+      <div class="fld"><label>Guests</label><span class="val">2 Adults</span></div>
+      <a class="btn btn-gold" href="#book">Search</a>
+    </div>
+
+    <div class="hero-rating">
+      <span class="stars" aria-hidden="true">★★★★★</span>
+      <span><strong>4.8</strong> from 640+ happy guests</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div class="about-copy reveal">
+      <p class="eyebrow">Welcome to The Riverside Inn</p>
+      <h2 style="font-size:clamp(2.1rem,4.6vw,3.3rem);color:var(--forest)">Boutique comfort, <em style="font-style:italic;color:var(--gold)">graceful hospitality.</em></h2>
+      <p>Tucked along the greener edge of Dombivli West, The Riverside Inn is a family-run boutique stay built for travellers who want more than a room. Eighteen individually styled rooms, a home-kitchen restaurant, and a team that remembers your name.</p>
+      <p>Whether you are here for business near Mumbai, a weekend of rest, or a family celebration, we blend the ease of a modern hotel with the warmth of a genuine welcome — filter coffee at dawn, fresh towels, and quiet you can actually hear.</p>
+      <div class="about-stats">
+        <div><div class="num">18</div><div class="lbl">Rooms & Suites</div></div>
+        <div><div class="num">4.8★</div><div class="lbl">Guest Rating</div></div>
+        <div><div class="num">12+</div><div class="lbl">Years Hosting</div></div>
+      </div>
+      <a class="btn btn-outline" href="#rooms">View Our Rooms</a>
+    </div>
+    <div class="about-media reveal d1">
+      <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1000&q=80" alt="Sunlit boutique hotel room with a neatly made bed, warm wood accents and soft linen." loading="lazy" />
+      <div class="badge">
+        <div class="b-num">24/7</div>
+        <div class="b-txt">Front desk & warm room service, whenever you need us.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ROOMS ============ -->
+<section class="rooms" id="rooms">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <p class="eyebrow center">Rooms & Suites</p>
+      <h2>Rest well in a room <em>made for you.</em></h2>
+      <p>Every room is finished with premium linen, blackout curtains and quiet air-conditioning. Rates include breakfast, Wi-Fi and all taxes.</p>
+    </div>
+    <div class="room-grid">
+
+      <article class="room-card reveal">
+        <div class="room-photo">
+          <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=900&q=80" alt="Deluxe room with a comfortable queen bed, warm lighting and a cosy reading corner." loading="lazy" />
+          <span class="tag">Most Popular</span>
+        </div>
+        <div class="room-body">
+          <h3>Deluxe Room</h3>
+          <p class="rdesc">A snug 220 sq ft retreat with a plush queen bed — ideal for solo travellers and couples.</p>
+          <div class="amen">
+            <span><svg viewBox="0 0 24 24"><path d="M5 13a10 10 0 0 1 14 0"/><path d="M8.5 16.5a5 5 0 0 1 7 0"/><circle cx="12" cy="20" r="1"/></svg>Free Wi-Fi</span>
+            <span><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M7 6V4M17 6V4"/></svg>Smart TV</span>
+            <span><svg viewBox="0 0 24 24"><path d="M4 20v-8a8 8 0 0 1 16 0v8"/><path d="M2 20h20"/></svg>Queen Bed</span>
+            <span><svg viewBox="0 0 24 24"><path d="M3 12h18M6 8h12M6 16h12"/></svg>AC</span>
+          </div>
+          <div class="room-foot">
+            <div class="price"><span class="p">₹3,200</span><div class="per">per night · incl. breakfast</div></div>
+            <a class="btn btn-outline" href="#book" data-room="Deluxe Room">Book</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="room-card reveal d1">
+        <div class="room-photo">
+          <img src="https://images.unsplash.com/photo-1595576508898-0ad5c879a061?auto=format&fit=crop&w=900&q=80" alt="Spacious executive room with a king bed, work desk and large windows letting in daylight." loading="lazy" />
+          <span class="tag">Best for Business</span>
+        </div>
+        <div class="room-body">
+          <h3>Executive Room</h3>
+          <p class="rdesc">A generous 320 sq ft room with a king bed, dedicated work desk and lounge chair.</p>
+          <div class="amen">
+            <span><svg viewBox="0 0 24 24"><path d="M5 13a10 10 0 0 1 14 0"/><path d="M8.5 16.5a5 5 0 0 1 7 0"/><circle cx="12" cy="20" r="1"/></svg>Free Wi-Fi</span>
+            <span><svg viewBox="0 0 24 24"><path d="M4 20v-6h16v6"/><path d="M6 14V8h12v6"/><path d="M9 8V5h6v3"/></svg>Work Desk</span>
+            <span><svg viewBox="0 0 24 24"><path d="M4 20v-8a8 8 0 0 1 16 0v8"/><path d="M2 20h20"/></svg>King Bed</span>
+            <span><svg viewBox="0 0 24 24"><path d="M3 12h18M6 8h12M6 16h12"/></svg>Mini Bar</span>
+          </div>
+          <div class="room-foot">
+            <div class="price"><span class="p">₹4,800</span><div class="per">per night · incl. breakfast</div></div>
+            <a class="btn btn-outline" href="#book" data-room="Executive Room">Book</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="room-card reveal d2">
+        <div class="room-photo">
+          <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=900&q=80" alt="Elegant suite with a separate living area, sofa, soft lighting and a view of greenery." loading="lazy" />
+          <span class="tag">Signature</span>
+        </div>
+        <div class="room-body">
+          <h3>Riverside Suite</h3>
+          <p class="rdesc">Our flagship 480 sq ft suite with a private lounge, bathtub and river-facing balcony.</p>
+          <div class="amen">
+            <span><svg viewBox="0 0 24 24"><path d="M5 13a10 10 0 0 1 14 0"/><path d="M8.5 16.5a5 5 0 0 1 7 0"/><circle cx="12" cy="20" r="1"/></svg>Free Wi-Fi</span>
+            <span><svg viewBox="0 0 24 24"><path d="M4 12h16v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M6 12V7a3 3 0 0 1 6 0"/></svg>Bathtub</span>
+            <span><svg viewBox="0 0 24 24"><path d="M3 20h18M5 20V9l7-5 7 5v11"/><path d="M9 20v-6h6v6"/></svg>Balcony</span>
+            <span><svg viewBox="0 0 24 24"><path d="M4 20v-6h16v6"/><path d="M6 14V8h12v6"/></svg>Lounge</span>
+          </div>
+          <div class="room-foot">
+            <div class="price"><span class="p">₹7,500</span><div class="per">per night · incl. breakfast</div></div>
+            <a class="btn btn-outline" href="#book" data-room="Riverside Suite">Book</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ AMENITIES ============ -->
+<section class="amenities" id="amenities">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <p class="eyebrow center">The Little Things</p>
+      <h2>Everything you need, <em style="font-style:italic;color:var(--gold-soft)">nothing you don't.</em></h2>
+      <p>Thoughtful amenities across the property, included with every stay.</p>
+    </div>
+    <div class="amen-grid">
+      <div class="amen-card reveal">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M5 13a10 10 0 0 1 14 0"/><path d="M8.5 16.5a5 5 0 0 1 7 0"/><circle cx="12" cy="20" r="1"/></svg></div>
+        <h3>High-Speed Wi-Fi</h3>
+        <p>Complimentary fibre internet in every room and across all common areas.</p>
+      </div>
+      <div class="amen-card reveal d1">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M6 3v6a3 3 0 0 0 6 0V3M9 3v18M15 3c-1.5 2-1.5 5 0 7v11"/></svg></div>
+        <h3>In-House Restaurant</h3>
+        <p>Home-style multi-cuisine kitchen serving breakfast, lunch and dinner daily.</p>
+      </div>
+      <div class="amen-card reveal d2">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 13l2-5h14l2 5"/><path d="M3 13v5h18v-5"/><circle cx="7" cy="18" r="1.5"/><circle cx="17" cy="18" r="1.5"/></svg></div>
+        <h3>Free Parking</h3>
+        <p>Secure on-site parking for cars and two-wheelers, monitored round the clock.</p>
+      </div>
+      <div class="amen-card reveal d3">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg></div>
+        <h3>24/7 Room Service</h3>
+        <p>A warm meal, extra pillows or a late-night chai — just one call away.</p>
+      </div>
+      <div class="amen-card reveal">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 12h18M6 8h12M6 16h12"/></svg></div>
+        <h3>Air Conditioning</h3>
+        <p>Whisper-quiet climate control in every room for a restful night's sleep.</p>
+      </div>
+      <div class="amen-card reveal d1">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 20V10l8-6 8 6v10"/><path d="M9 20v-6h6v6"/><path d="M2 20h20"/></svg></div>
+        <h3>Airport & Station Pickup</h3>
+        <p>Prearranged cabs to Dombivli station, Mumbai airport and city centre.</p>
+      </div>
+      <div class="amen-card reveal d2">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 19h16M6 19V8l6-4 6 4v11"/><path d="M10 13h4v6h-4z"/></svg></div>
+        <h3>Daily Housekeeping</h3>
+        <p>Spotless rooms, fresh linen and turndown service every single day.</p>
+      </div>
+      <div class="amen-card reveal d3">
+        <div class="ico"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <h3>Events & Meetings</h3>
+        <p>A cosy hall for family functions, small conferences and celebrations.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="gallery" id="gallery">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <p class="eyebrow center">Gallery</p>
+      <h2>A look around <em>the inn.</em></h2>
+      <p>From lamplit rooms to the courtyard restaurant — a glimpse of what's waiting.</p>
+    </div>
+    <div class="gal-grid reveal">
+      <figure class="gspan-2 grow-2"><img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1100&q=80" alt="Warmly lit hotel facade and entrance in the evening." loading="lazy" /></figure>
+      <figure><img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=700&q=80" alt="Inviting hotel bedroom with layered pillows and soft lighting." loading="lazy" /></figure>
+      <figure><img src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?auto=format&fit=crop&w=700&q=80" alt="Clean modern bathroom with rainfall shower." loading="lazy" /></figure>
+      <figure class="gspan-2"><img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1100&q=80" alt="Bright hotel lobby lounge with comfortable seating." loading="lazy" /></figure>
+      <figure><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=700&q=80" alt="Restaurant table set with warm plates and cutlery." loading="lazy" /></figure>
+      <figure><img src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c?auto=format&fit=crop&w=700&q=80" alt="Cosy hotel corridor leading to guest rooms." loading="lazy" /></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NEARBY ============ -->
+<section class="attractions" id="nearby">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Explore The Neighbourhood</p>
+      <h2>What's <em>nearby.</em></h2>
+      <p>Everything you'd want to see, within an easy drive from the inn.</p>
+    </div>
+    <div class="attr-grid">
+      <div class="attr-card reveal">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=300&q=80" alt="Bustling local market street." loading="lazy" /></div>
+        <div><h3>Dombivli Market</h3><div class="dist">1.5 km · 6 min</div><p>Vibrant local bazaar for street food, spices and everyday finds.</p></div>
+      </div>
+      <div class="attr-card reveal d1">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=300&q=80" alt="Historic temple architecture." loading="lazy" /></div>
+        <div><h3>Ganesh Mandir</h3><div class="dist">2.2 km · 9 min</div><p>A serene, much-loved temple — beautiful for a quiet morning visit.</p></div>
+      </div>
+      <div class="attr-card reveal d2">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=300&q=80" alt="Riverside walking promenade at golden hour." loading="lazy" /></div>
+        <div><h3>Ulhas Riverfront</h3><div class="dist">900 m · 4 min</div><p>A calm waterside stretch for sunset walks right by the property.</p></div>
+      </div>
+      <div class="attr-card reveal d3">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1519677100203-a0e668c92439?auto=format&fit=crop&w=300&q=80" alt="Commuter railway platform." loading="lazy" /></div>
+        <div><h3>Dombivli Station</h3><div class="dist">3 km · 12 min</div><p>Central line connectivity — CST in about an hour, ideal for business.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REVIEWS ============ -->
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <p class="eyebrow center">Guest Stories</p>
+      <h2>Loved by our <em style="font-style:italic;color:var(--gold-soft)">guests.</em></h2>
+    </div>
+    <div class="rev-grid">
+      <div class="rev-card reveal">
+        <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+        <blockquote>"Spotless room, unbelievably warm staff and the best filter coffee I've had in ages. It felt less like a hotel and more like a friend's home."</blockquote>
+        <div class="rev-who">
+          <img class="av" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=120&q=80" alt="" loading="lazy" />
+          <div><div class="nm">Ananya Deshpande</div><div class="rl">Weekend stay · Pune</div></div>
+        </div>
+      </div>
+      <div class="rev-card reveal d1">
+        <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+        <blockquote>"Stayed three nights on work. Fast Wi-Fi, a proper desk and quiet AC — everything a business traveller actually needs. The station pickup was a lovely touch."</blockquote>
+        <div class="rev-who">
+          <img class="av" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=80" alt="" loading="lazy" />
+          <div><div class="nm">Rohit Mehta</div><div class="rl">Business trip · Bengaluru</div></div>
+        </div>
+      </div>
+      <div class="rev-card reveal d2">
+        <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+        <blockquote>"We booked the Riverside Suite for our anniversary. The balcony view at sunrise was magical and the team surprised us with a cake. Absolutely coming back."</blockquote>
+        <div class="rev-who">
+          <img class="av" src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=120&q=80" alt="" loading="lazy" />
+          <div><div class="nm">Priya & Karan</div><div class="rl">Anniversary · Mumbai</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BOOKING / CONTACT ============ -->
+<section class="book" id="book">
+  <div class="wrap book-grid">
+    <div class="book-info reveal">
+      <p class="eyebrow">Reservations</p>
+      <h2>Enquire about <em>your stay.</em></h2>
+      <p>Tell us your dates and we'll confirm availability within a few hours. For instant booking, give us a call — we're always happy to help.</p>
+      <ul class="contact-list">
+        <li>
+          <span class="ci"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg></span>
+          <div><div class="lbl">Address</div><div class="txt">Riverside Lane, Off MIDC Road,<br />Dombivli West, Maharashtra 421202</div></div>
+        </li>
+        <li>
+          <span class="ci"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg></span>
+          <div><div class="lbl">Phone</div><a class="txt" href="tel:+912212345678">+91 22 1234 5678</a> · <a class="txt" href="tel:+919876543210">+91 98765 43210</a></div>
+        </li>
+        <li>
+          <span class="ci"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+          <div><div class="lbl">Email</div><a class="txt" href="mailto:stay@riversideinn.example">stay@riversideinn.example</a></div>
+        </li>
+        <li>
+          <span class="ci"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+          <div><div class="lbl">Check-in / Check-out</div><div class="txt">Check-in from 1:00 PM · Check-out by 11:00 AM</div></div>
+        </li>
+      </ul>
+      <div class="map">
+        <iframe title="Map showing The Riverside Inn location in Dombivli West"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=73.05%2C19.19%2C73.11%2C19.24&layer=mapnik&marker=19.215%2C73.08"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+
+    <form class="card reveal d1" id="bookingForm" novalidate>
+      <h3>Booking Enquiry</h3>
+      <p class="fmsub">No payment now — we'll email you a confirmation.</p>
+      <div class="frow">
+        <div class="field">
+          <label for="name">Full Name</label>
+          <input id="name" name="name" type="text" placeholder="Your name" required autocomplete="name" />
+        </div>
+        <div class="field">
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" type="tel" placeholder="+91 …" required autocomplete="tel" />
+        </div>
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" required autocomplete="email" />
+      </div>
+      <div class="frow">
+        <div class="field">
+          <label for="checkin">Check-in</label>
+          <input id="checkin" name="checkin" type="date" required />
+        </div>
+        <div class="field">
+          <label for="checkout">Check-out</label>
+          <input id="checkout" name="checkout" type="date" required />
+        </div>
+      </div>
+      <div class="frow">
+        <div class="field">
+          <label for="guests">Guests</label>
+          <select id="guests" name="guests">
+            <option>1 Adult</option>
+            <option selected>2 Adults</option>
+            <option>2 Adults, 1 Child</option>
+            <option>2 Adults, 2 Children</option>
+            <option>3+ Adults</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="room">Room Type</label>
+          <select id="room" name="room">
+            <option>Deluxe Room — ₹3,200</option>
+            <option>Executive Room — ₹4,800</option>
+            <option>Riverside Suite — ₹7,500</option>
+          </select>
+        </div>
+      </div>
+      <div class="field">
+        <label for="message">Special Requests</label>
+        <textarea id="message" name="message" placeholder="Early check-in, extra bed, dietary needs…"></textarea>
+      </div>
+      <button class="btn btn-gold" type="submit">Send Enquiry</button>
+      <p class="form-note">This is a demo form — submissions are not stored or sent.</p>
+      <div class="success" id="successMsg" role="status" aria-live="polite">
+        <svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>
+        <span>Thank you! Your enquiry has been received — we'll be in touch shortly.</span>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="logo" href="#top"><span class="mark" aria-hidden="true">R</span><span>The Riverside Inn</span></a>
+        <p>A family-run boutique stay in Dombivli West — warm hospitality, quiet comfort, and easy connectivity to Mumbai.</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M15 3h-3a4 4 0 0 0-4 4v3H5v4h3v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M3 21l1.7-5A8 8 0 1 1 8 19.3z"/><path d="M8.5 9.5c0 3 2 5 5 5"/></svg></a>
+        </div>
+      </div>
+      <div class="foot-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#rooms">Rooms & Suites</a></li>
+          <li><a href="#amenities">Amenities</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Guest Info</h4>
+        <ul>
+          <li><a href="#nearby">Nearby Attractions</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#book">Book a Stay</a></li>
+          <li>Check-in 1 PM · Out 11 AM</li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Contact</h4>
+        <ul>
+          <li>Riverside Lane, Off MIDC Road,<br />Dombivli West 421202</li>
+          <li><a href="tel:+912212345678">+91 22 1234 5678</a></li>
+          <li><a href="mailto:stay@riversideinn.example">stay@riversideinn.example</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year"></span> The Riverside Inn · Dombivli West. All rights reserved.</span>
+      <span>Website crafted by <a href="https://www.parshwaventures.co.in" target="_blank" rel="noopener">Parshwaventures</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Sticky header shrink
+  const header = document.getElementById('header');
+  const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 40);
+  onScroll();
+  window.addEventListener('scroll', onScroll, {passive:true});
+
+  // Mobile nav
+  const burger = document.getElementById('burger');
+  const navLinks = document.getElementById('navLinks');
+  const navmask = document.getElementById('navmask');
+  const closeNav = () => {
+    navLinks.classList.remove('open');
+    navmask.classList.remove('open');
+    burger.setAttribute('aria-expanded','false');
+    burger.setAttribute('aria-label','Open menu');
+  };
+  burger.addEventListener('click', () => {
+    const open = navLinks.classList.toggle('open');
+    navmask.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', String(open));
+    burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  });
+  navmask.addEventListener('click', closeNav);
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', closeNav));
+
+  // Prefill room type from "Book" buttons
+  const roomSelect = document.getElementById('room');
+  document.querySelectorAll('[data-room]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const wanted = btn.getAttribute('data-room');
+      [...roomSelect.options].forEach(o => { if (o.text.startsWith(wanted)) roomSelect.value = o.value; });
+    });
+  });
+
+  // Reveal on scroll
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {threshold:0.14, rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.reveal:not(.in)').forEach(el => io.observe(el));
+
+  // Booking form
+  const form = document.getElementById('bookingForm');
+  const success = document.getElementById('successMsg');
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    if (!form.checkValidity()){ form.reportValidity(); return; }
+    success.classList.add('show');
+    form.querySelector('button[type=submit]').textContent = 'Enquiry Sent ✓';
+    setTimeout(() => { success.scrollIntoView({behavior:'smooth', block:'center'}); }, 60);
+    form.reset();
+  });
+</script>
+</body>
+</html>
