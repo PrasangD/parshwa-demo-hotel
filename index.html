@@ -700,7 +700,9 @@
       </div>
     </div>
 
-    <form class="card reveal d1" id="bookingForm" novalidate>
+    <form class="card reveal d1" id="bookingForm" novalidate action="https://formspree.io/f/xvzjrvyv" method="POST">
+      <input type="hidden" name="_subject" value="New booking enquiry — The Riverside Inn (hotel demo)">
+      <input type="hidden" name="_source" value="The Riverside Inn — Parshwaventures demo site">
       <h3>Booking Enquiry</h3>
       <p class="fmsub">No payment now — we'll email you a confirmation.</p>
       <div class="frow">
@@ -856,13 +858,26 @@
   // Booking form
   const form = document.getElementById('bookingForm');
   const success = document.getElementById('successMsg');
-  form.addEventListener('submit', (e) => {
+  form.addEventListener('submit', async (e) => {
     e.preventDefault();
     if (!form.checkValidity()){ form.reportValidity(); return; }
-    success.classList.add('show');
-    form.querySelector('button[type=submit]').textContent = 'Enquiry Sent ✓';
-    setTimeout(() => { success.scrollIntoView({behavior:'smooth', block:'center'}); }, 60);
-    form.reset();
+    const submitBtn = form.querySelector('button[type=submit]');
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Sending…';
+    try {
+      const res = await fetch(form.action, { method:'POST', body: new FormData(form), headers:{ 'Accept':'application/json' } });
+      if (!res.ok) throw new Error('Request failed');
+      success.classList.add('show');
+      submitBtn.textContent = 'Enquiry Sent ✓';
+      setTimeout(() => { success.scrollIntoView({behavior:'smooth', block:'center'}); }, 60);
+      form.reset();
+    } catch (err) {
+      success.querySelector('span').textContent = 'Something went wrong — please call us at +91 22 1234 5678 or email stay@riversideinn.example.';
+      success.classList.add('show');
+      submitBtn.disabled = false;
+      submitBtn.textContent = 'Send Enquiry';
+      setTimeout(() => { success.scrollIntoView({behavior:'smooth', block:'center'}); }, 60);
+    }
   });
 </script>
 </body>
